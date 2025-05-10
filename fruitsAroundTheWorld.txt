@@ -6,4 +6,5 @@ EUROPA:
 2- Pear (Pyrus communis): Native to Europe and Western Asia, pears have been cultivated since ancient times and are a widely enjoyed fruit in Europe.
 3- Grape (Vitis vinifera): Cultivated for millennia in Europe, grapes are essential for wine production and are also enjoyed as table fruit and dried as raisins, sultanas, and currants.
 4- Strawberry (Fragaria vesca): The wild strawberry is native to Europe, and while the modern cultivated strawberry is a hybrid involving American species, its European heritage is strong.
+5- Raspberry (Rubus idaeus): Native to Europe and northern Asia, raspberries are a popular summer fruit, eaten fresh and used in jams, desserts, and liqueurs.
 
