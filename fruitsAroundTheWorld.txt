@@ -5,3 +5,5 @@ AMERICA:
 1- Pineapple (Ananas comosus): Native to South America, this tropical fruit is now cultivated worldwide and enjoyed fresh, canned, and in various culinary applications.
 2- Avocado (Persea americana): Originating in Mesoamerica, avocados are globally popular for their creamy texture and nutritional value, used in everything from salads to guacamole.
 3- Blueberries (Vaccinium spp.): Native to North America, these small, sweet berries are now widely cultivated and consumed for their taste and health benefits.
+4- Cranberries (Vaccinium macrocarpon): Another North American native, cranberries are a staple in American cuisine, especially around holidays, and are also used in juices and supplements.
+
