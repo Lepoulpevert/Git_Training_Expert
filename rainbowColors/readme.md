@@ -1,0 +1,1 @@
+# This folder contains one file for each rainbow color
