@@ -1,4 +1,6 @@
+The color **green** is the middle color of the visible light spectrum and is the most common color in the natural world. It is a secondary color, formed by mixing blue and yellow. Green is often associated with nature, growth, and life.
 
+***
 
 ### Scientific Properties
 
